@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Brave Proxy</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">BRAVE PROXY</p>
+          <h1>Brave Proxy</h1>
+        </div>
+        <span id="modeBadge" class="badge">Normal</span>
+      </header>
+
+      <div id="incognitoNotice" class="notice" data-i18n-html="noticeIncognito" hidden></div>
+
+      <section class="active-panel" aria-labelledby="activeHeading">
+        <div>
+          <p class="eyebrow" data-i18n="eyebrowActive">AKTİF PROFİL</p>
+          <h2 id="activeHeading">Proxy kapalı</h2>
+          <p id="activeDetails" class="muted">Bu Brave penceresinde doğrudan bağlantı kullanılıyor.</p>
+        </div>
+        <button id="disableButton" class="button button-quiet" type="button" data-i18n="btnDisable">Proxy'yi kapat</button>
+      </section>
+
+      <section class="panel" aria-labelledby="formHeading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="eyebrowForm">PROFİL</p>
+            <h2 id="formHeading" data-i18n="formNew">Yeni proxy ekle</h2>
+          </div>
+          <button id="cancelEdit" class="text-button" type="button" data-i18n="cancelEdit" hidden>İptal</button>
+        </div>
+
+        <form id="profileForm" novalidate>
+          <input id="profileId" type="hidden" />
+
+          <label>
+            <span data-i18n="labelProfileName">Profil adı</span>
+            <input id="name" name="name" type="text" maxlength="80" data-i18n-placeholder="placeholderProfileName" placeholder="Almanya 01" required />
+          </label>
+
+          <div class="form-row">
+            <label>
+              <span data-i18n="labelHost">IP / host</span>
+              <input id="host" name="host" type="text" maxlength="253" placeholder="203.0.113.10" required />
+            </label>
+            <label class="port-field">
+              <span data-i18n="labelPort">Port</span>
+              <input id="port" name="port" type="number" min="1" max="65535" placeholder="3128" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              <span data-i18n="labelUsername">Kullanıcı adı</span> <span class="optional" data-i18n="optionalTag">(opsiyonel)</span>
+              <input id="username" name="username" type="text" autocomplete="username" />
+            </label>
+            <label>
+              <span data-i18n="labelPassword">Parola</span> <span class="optional" data-i18n="optionalTag">(opsiyonel)</span>
+              <input id="password" name="password" type="password" autocomplete="current-password" />
+            </label>
+          </div>
+
+          <button id="saveButton" class="button button-primary" type="submit" data-i18n="saveNew">Profili kaydet</button>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="profilesHeading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow" data-i18n="eyebrowProfiles">KAYITLI PROXYLER</p>
+            <h2 id="profilesHeading" data-i18n="profilesHeading">Profiller</h2>
+          </div>
+          <span id="profileCount" class="count">0</span>
+        </div>
+        <div id="profiles" class="profiles" aria-live="polite"></div>
+      </section>
+
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+      <p class="footnote" data-i18n="footnote">Ülke bilgisi proxy host adresiyle otomatik sorgulanır.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

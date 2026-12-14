@@ -1,0 +1,155 @@
+{
+  "activated": {
+    "message": "$1 aktif edildi."
+  },
+  "activeHere": {
+    "message": "Bu pencerede aktif"
+  },
+  "activeOff": {
+    "message": "Proxy kapalı"
+  },
+  "activeOffDetails": {
+    "message": "Bu Brave penceresinde doğrudan bağlantı kullanılıyor."
+  },
+  "authNo": {
+    "message": "Kimlik doğrulamasız"
+  },
+  "authYes": {
+    "message": "Kimlik doğrulamalı"
+  },
+  "btnDelete": {
+    "message": "Sil"
+  },
+  "btnDisable": {
+    "message": "Proxy'yi kapat"
+  },
+  "btnEdit": {
+    "message": "Düzenle"
+  },
+  "btnUse": {
+    "message": "Kullan"
+  },
+  "cancelEdit": {
+    "message": "İptal"
+  },
+  "confirmDelete": {
+    "message": "“$1” profili silinsin mi?"
+  },
+  "countryNotFound": {
+    "message": "Ülke bulunamadı"
+  },
+  "deleted": {
+    "message": "Profil silindi."
+  },
+  "emptyProfiles": {
+    "message": "Henüz proxy profili eklenmedi."
+  },
+  "errCountryHttp": {
+    "message": "Ülke servisi HTTP $1"
+  },
+  "errCountryMissing": {
+    "message": "Ülke bilgisi bulunamadı."
+  },
+  "errFailed": {
+    "message": "İşlem başarısız."
+  },
+  "errHost": {
+    "message": "Geçerli bir proxy IP adresi veya alan adı girin."
+  },
+  "errIncognito": {
+    "message": "Gizli pencere izni kapalı. brave://extensions sayfasından bu izni açın."
+  },
+  "errName": {
+    "message": "Profil adı 1-80 karakter olmalı."
+  },
+  "errPort": {
+    "message": "Port 1-65535 arasında olmalı."
+  },
+  "errProfileNotFound": {
+    "message": "Profil bulunamadı."
+  },
+  "errTooLong": {
+    "message": "Kullanıcı adı veya parola çok uzun."
+  },
+  "errUnknownAction": {
+    "message": "Bilinmeyen işlem."
+  },
+  "extDescription": {
+    "message": "Brave için çoklu Squid proxy profilleri: tek tıkla proxy değiştir."
+  },
+  "extName": {
+    "message": "Brave Proxy"
+  },
+  "eyebrowActive": {
+    "message": "AKTİF PROFİL"
+  },
+  "eyebrowForm": {
+    "message": "PROFİL"
+  },
+  "eyebrowProfiles": {
+    "message": "KAYITLI PROXYLER"
+  },
+  "footnote": {
+    "message": "Ülke bilgisi proxy host adresiyle otomatik sorgulanır."
+  },
+  "formEdit": {
+    "message": "Profili düzenle"
+  },
+  "formNew": {
+    "message": "Yeni proxy ekle"
+  },
+  "inheritedPrefix": {
+    "message": "Normal pencereden devralındı · "
+  },
+  "labelHost": {
+    "message": "IP / host"
+  },
+  "labelPassword": {
+    "message": "Parola"
+  },
+  "labelPort": {
+    "message": "Port"
+  },
+  "labelProfileName": {
+    "message": "Profil adı"
+  },
+  "labelUsername": {
+    "message": "Kullanıcı adı"
+  },
+  "modeIncognito": {
+    "message": "Gizli pencere"
+  },
+  "modeRegular": {
+    "message": "Normal pencere"
+  },
+  "noticeIncognito": {
+    "message": "Gizli pencerede kullanmak için uzantı ayrıntılarından <strong>Gizli modda izin ver</strong> seçeneğini açın."
+  },
+  "optionalTag": {
+    "message": "(opsiyonel)"
+  },
+  "placeholderProfileName": {
+    "message": "Almanya 01"
+  },
+  "profilesHeading": {
+    "message": "Profiller"
+  },
+  "proxyOff": {
+    "message": "Proxy kapatıldı."
+  },
+  "saveEdit": {
+    "message": "Değişiklikleri kaydet"
+  },
+  "saveNew": {
+    "message": "Profili kaydet"
+  },
+  "savedNoCountry": {
+    "message": "Profil kaydedildi; ülke bilgisi şu an alınamadı."
+  },
+  "savedOk": {
+    "message": "Profil kaydedildi ve ülke bilgisi güncellendi."
+  },
+  "saving": {
+    "message": "Proxy kaydediliyor…"
+  }
+}

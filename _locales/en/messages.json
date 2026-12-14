@@ -1,0 +1,155 @@
+{
+  "activated": {
+    "message": "$1 activated."
+  },
+  "activeHere": {
+    "message": "Active in this window"
+  },
+  "activeOff": {
+    "message": "Proxy off"
+  },
+  "activeOffDetails": {
+    "message": "This Brave window is using a direct connection."
+  },
+  "authNo": {
+    "message": "No authentication"
+  },
+  "authYes": {
+    "message": "With authentication"
+  },
+  "btnDelete": {
+    "message": "Delete"
+  },
+  "btnDisable": {
+    "message": "Turn off proxy"
+  },
+  "btnEdit": {
+    "message": "Edit"
+  },
+  "btnUse": {
+    "message": "Use"
+  },
+  "cancelEdit": {
+    "message": "Cancel"
+  },
+  "confirmDelete": {
+    "message": "Delete profile \"$1\"?"
+  },
+  "countryNotFound": {
+    "message": "Country not found"
+  },
+  "deleted": {
+    "message": "Profile deleted."
+  },
+  "emptyProfiles": {
+    "message": "No proxy profiles added yet."
+  },
+  "errCountryHttp": {
+    "message": "Country service returned HTTP $1"
+  },
+  "errCountryMissing": {
+    "message": "Country info not found."
+  },
+  "errFailed": {
+    "message": "Operation failed."
+  },
+  "errHost": {
+    "message": "Enter a valid proxy IP address or domain name."
+  },
+  "errIncognito": {
+    "message": "Private window permission is off. Enable it on the brave://extensions page."
+  },
+  "errName": {
+    "message": "Profile name must be 1-80 characters."
+  },
+  "errPort": {
+    "message": "Port must be between 1 and 65535."
+  },
+  "errProfileNotFound": {
+    "message": "Profile not found."
+  },
+  "errTooLong": {
+    "message": "Username or password is too long."
+  },
+  "errUnknownAction": {
+    "message": "Unknown action."
+  },
+  "extDescription": {
+    "message": "Multiple Squid proxy profiles for Brave: switch proxies in one click."
+  },
+  "extName": {
+    "message": "Brave Proxy"
+  },
+  "eyebrowActive": {
+    "message": "ACTIVE PROFILE"
+  },
+  "eyebrowForm": {
+    "message": "PROFILE"
+  },
+  "eyebrowProfiles": {
+    "message": "SAVED PROXIES"
+  },
+  "footnote": {
+    "message": "Country is looked up automatically from the proxy host address."
+  },
+  "formEdit": {
+    "message": "Edit profile"
+  },
+  "formNew": {
+    "message": "Add new proxy"
+  },
+  "inheritedPrefix": {
+    "message": "Inherited from regular window · "
+  },
+  "labelHost": {
+    "message": "IP / host"
+  },
+  "labelPassword": {
+    "message": "Password"
+  },
+  "labelPort": {
+    "message": "Port"
+  },
+  "labelProfileName": {
+    "message": "Profile name"
+  },
+  "labelUsername": {
+    "message": "Username"
+  },
+  "modeIncognito": {
+    "message": "Private window"
+  },
+  "modeRegular": {
+    "message": "Regular window"
+  },
+  "noticeIncognito": {
+    "message": "To use in private windows, enable <strong>Allow in private mode</strong> in the extension details."
+  },
+  "optionalTag": {
+    "message": "(optional)"
+  },
+  "placeholderProfileName": {
+    "message": "Germany 01"
+  },
+  "profilesHeading": {
+    "message": "Profiles"
+  },
+  "proxyOff": {
+    "message": "Proxy turned off."
+  },
+  "saveEdit": {
+    "message": "Save changes"
+  },
+  "saveNew": {
+    "message": "Save profile"
+  },
+  "savedNoCountry": {
+    "message": "Profile saved; country info is unavailable right now."
+  },
+  "savedOk": {
+    "message": "Profile saved and country info updated."
+  },
+  "saving": {
+    "message": "Saving proxy…"
+  }
+}

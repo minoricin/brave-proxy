@@ -1,0 +1,155 @@
+{
+  "activated": {
+    "message": "$1 aktiviert."
+  },
+  "activeHere": {
+    "message": "In diesem Fenster aktiv"
+  },
+  "activeOff": {
+    "message": "Proxy aus"
+  },
+  "activeOffDetails": {
+    "message": "Dieses Brave-Fenster nutzt eine direkte Verbindung."
+  },
+  "authNo": {
+    "message": "Ohne Authentifizierung"
+  },
+  "authYes": {
+    "message": "Mit Authentifizierung"
+  },
+  "btnDelete": {
+    "message": "Löschen"
+  },
+  "btnDisable": {
+    "message": "Proxy deaktivieren"
+  },
+  "btnEdit": {
+    "message": "Bearbeiten"
+  },
+  "btnUse": {
+    "message": "Verwenden"
+  },
+  "cancelEdit": {
+    "message": "Abbrechen"
+  },
+  "confirmDelete": {
+    "message": "Profil „$1“ löschen?"
+  },
+  "countryNotFound": {
+    "message": "Land nicht gefunden"
+  },
+  "deleted": {
+    "message": "Profil gelöscht."
+  },
+  "emptyProfiles": {
+    "message": "Noch keine Proxy-Profile hinzugefügt."
+  },
+  "errCountryHttp": {
+    "message": "Länderdienst antwortete mit HTTP $1"
+  },
+  "errCountryMissing": {
+    "message": "Länderinfo nicht gefunden."
+  },
+  "errFailed": {
+    "message": "Vorgang fehlgeschlagen."
+  },
+  "errHost": {
+    "message": "Gib eine gültige Proxy-IP-Adresse oder Domain ein."
+  },
+  "errIncognito": {
+    "message": "Berechtigung für private Fenster ist deaktiviert. Aktiviere sie auf der Seite brave://extensions."
+  },
+  "errName": {
+    "message": "Der Profilname muss 1-80 Zeichen lang sein."
+  },
+  "errPort": {
+    "message": "Der Port muss zwischen 1 und 65535 liegen."
+  },
+  "errProfileNotFound": {
+    "message": "Profil nicht gefunden."
+  },
+  "errTooLong": {
+    "message": "Benutzername oder Passwort ist zu lang."
+  },
+  "errUnknownAction": {
+    "message": "Unbekannter Vorgang."
+  },
+  "extDescription": {
+    "message": "Mehrere Squid-Proxy-Profile für Brave: Proxys mit einem Klick wechseln."
+  },
+  "extName": {
+    "message": "Brave Proxy"
+  },
+  "eyebrowActive": {
+    "message": "AKTIVES PROFIL"
+  },
+  "eyebrowForm": {
+    "message": "PROFIL"
+  },
+  "eyebrowProfiles": {
+    "message": "GESPEICHERTE PROXYS"
+  },
+  "footnote": {
+    "message": "Das Land wird automatisch anhand der Proxy-Hostadresse ermittelt."
+  },
+  "formEdit": {
+    "message": "Profil bearbeiten"
+  },
+  "formNew": {
+    "message": "Neuen Proxy hinzufügen"
+  },
+  "inheritedPrefix": {
+    "message": "Vom normalen Fenster übernommen · "
+  },
+  "labelHost": {
+    "message": "IP / Host"
+  },
+  "labelPassword": {
+    "message": "Passwort"
+  },
+  "labelPort": {
+    "message": "Port"
+  },
+  "labelProfileName": {
+    "message": "Profilname"
+  },
+  "labelUsername": {
+    "message": "Benutzername"
+  },
+  "modeIncognito": {
+    "message": "Privates Fenster"
+  },
+  "modeRegular": {
+    "message": "Normales Fenster"
+  },
+  "noticeIncognito": {
+    "message": "Um die Erweiterung in privaten Fenstern zu nutzen, aktiviere <strong>In privatem Modus erlauben</strong> in den Erweiterungsdetails."
+  },
+  "optionalTag": {
+    "message": "(optional)"
+  },
+  "placeholderProfileName": {
+    "message": "Deutschland 01"
+  },
+  "profilesHeading": {
+    "message": "Profile"
+  },
+  "proxyOff": {
+    "message": "Proxy deaktiviert."
+  },
+  "saveEdit": {
+    "message": "Änderungen speichern"
+  },
+  "saveNew": {
+    "message": "Profil speichern"
+  },
+  "savedNoCountry": {
+    "message": "Profil gespeichert; Länderinfo ist derzeit nicht verfügbar."
+  },
+  "savedOk": {
+    "message": "Profil gespeichert und Länderinfo aktualisiert."
+  },
+  "saving": {
+    "message": "Proxy wird gespeichert…"
+  }
+}

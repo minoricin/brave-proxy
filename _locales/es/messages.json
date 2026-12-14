@@ -1,0 +1,155 @@
+{
+  "activated": {
+    "message": "$1 activado."
+  },
+  "activeHere": {
+    "message": "Activo en esta ventana"
+  },
+  "activeOff": {
+    "message": "Proxy desactivado"
+  },
+  "activeOffDetails": {
+    "message": "Esta ventana de Brave usa una conexión directa."
+  },
+  "authNo": {
+    "message": "Sin autenticación"
+  },
+  "authYes": {
+    "message": "Con autenticación"
+  },
+  "btnDelete": {
+    "message": "Eliminar"
+  },
+  "btnDisable": {
+    "message": "Desactivar proxy"
+  },
+  "btnEdit": {
+    "message": "Editar"
+  },
+  "btnUse": {
+    "message": "Usar"
+  },
+  "cancelEdit": {
+    "message": "Cancelar"
+  },
+  "confirmDelete": {
+    "message": "¿Eliminar el perfil «$1»?"
+  },
+  "countryNotFound": {
+    "message": "País no encontrado"
+  },
+  "deleted": {
+    "message": "Perfil eliminado."
+  },
+  "emptyProfiles": {
+    "message": "Todavía no hay perfiles de proxy."
+  },
+  "errCountryHttp": {
+    "message": "El servicio de país respondió HTTP $1"
+  },
+  "errCountryMissing": {
+    "message": "No se encontró información del país."
+  },
+  "errFailed": {
+    "message": "Operación fallida."
+  },
+  "errHost": {
+    "message": "Introduce una dirección IP o dominio de proxy válido."
+  },
+  "errIncognito": {
+    "message": "El permiso de ventana privada está desactivado. Actívalo en la página brave://extensions."
+  },
+  "errName": {
+    "message": "El nombre del perfil debe tener entre 1 y 80 caracteres."
+  },
+  "errPort": {
+    "message": "El puerto debe estar entre 1 y 65535."
+  },
+  "errProfileNotFound": {
+    "message": "Perfil no encontrado."
+  },
+  "errTooLong": {
+    "message": "El usuario o la contraseña es demasiado largo."
+  },
+  "errUnknownAction": {
+    "message": "Acción desconocida."
+  },
+  "extDescription": {
+    "message": "Varios perfiles de proxy Squid para Brave: cambia de proxy con un clic."
+  },
+  "extName": {
+    "message": "Brave Proxy"
+  },
+  "eyebrowActive": {
+    "message": "PERFIL ACTIVO"
+  },
+  "eyebrowForm": {
+    "message": "PERFIL"
+  },
+  "eyebrowProfiles": {
+    "message": "PROXYS GUARDADOS"
+  },
+  "footnote": {
+    "message": "El país se consulta automáticamente a partir de la dirección del host del proxy."
+  },
+  "formEdit": {
+    "message": "Editar perfil"
+  },
+  "formNew": {
+    "message": "Añadir nuevo proxy"
+  },
+  "inheritedPrefix": {
+    "message": "Heredado de la ventana normal · "
+  },
+  "labelHost": {
+    "message": "IP / host"
+  },
+  "labelPassword": {
+    "message": "Contraseña"
+  },
+  "labelPort": {
+    "message": "Puerto"
+  },
+  "labelProfileName": {
+    "message": "Nombre del perfil"
+  },
+  "labelUsername": {
+    "message": "Usuario"
+  },
+  "modeIncognito": {
+    "message": "Ventana privada"
+  },
+  "modeRegular": {
+    "message": "Ventana normal"
+  },
+  "noticeIncognito": {
+    "message": "Para usarlo en ventanas privadas, activa <strong>Permitir en modo privado</strong> en los detalles de la extensión."
+  },
+  "optionalTag": {
+    "message": "(opcional)"
+  },
+  "placeholderProfileName": {
+    "message": "Alemania 01"
+  },
+  "profilesHeading": {
+    "message": "Perfiles"
+  },
+  "proxyOff": {
+    "message": "Proxy desactivado."
+  },
+  "saveEdit": {
+    "message": "Guardar cambios"
+  },
+  "saveNew": {
+    "message": "Guardar perfil"
+  },
+  "savedNoCountry": {
+    "message": "Perfil guardado; la información del país no está disponible ahora."
+  },
+  "savedOk": {
+    "message": "Perfil guardado e información del país actualizada."
+  },
+  "saving": {
+    "message": "Guardando proxy…"
+  }
+}
