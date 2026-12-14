@@ -1,31 +1,31 @@
 # Brave Proxy
 
-Brave içinde birden fazla Squid/HTTP proxy profilini saklayıp tek tıkla değiştiren Manifest V3 eklentisi.
+A Manifest V3 extension for Brave that stores multiple Squid/HTTP proxy profiles and switches between them with one click.
 
-## Brave'e yükleme
+## Installing in Brave
 
-1. [Releases](https://github.com/minoricin/brave-proxy/releases/latest) sayfasından `brave-proxy-*.zip` dosyasını indirip bir klasöre çıkarın (ya da bu repoyu indirin).
-2. Brave'de `brave://extensions` adresini açın, sağ üstten **Geliştirici modu**nu açın.
-3. **Paketlenmemiş öğe yükle** seçeneğine basıp çıkardığınız klasörü seçin.
-4. Eklenti ayrıntılarında **Gizli modda izin ver** seçeneğini açın.
+1. Download `brave-proxy-*.zip` from the [Releases](https://github.com/minoricin/brave-proxy/releases/latest) page and extract it to a folder (or download this repository).
+2. Open `brave://extensions` in Brave and turn on **Developer mode** in the top right corner.
+3. Click **Load unpacked** and select the extracted folder.
+4. In the extension details, turn on **Allow in Private**.
 
-Klasörü silmeyin veya taşımayın; eklenti doğrudan o klasörden çalışır. Paketlenmemiş yükleme, Brave'in mağaza dışı `.crx` dosyalarına uyguladığı doğrulama kilidine takılmaz.
+Do not delete or move the folder, since the extension runs directly from it. Loading it unpacked avoids the verification lock Brave applies to `.crx` files from outside the store.
 
-## Özellikler
+## Features
 
-- Birden fazla proxy profili: IP/host, port, kullanıcı adı ve parola.
-- Profil eklerken proxy host adresinin ülkesi otomatik gösterilir.
-- Popup içinden tek tıkla aktif proxy değiştirilebilir veya kapatılabilir.
-- Normal ve gizli Brave pencereleri için ayrı aktif profil tutulur.
-- Proxy kimlik doğrulaması `webRequestAuthProvider` ile otomatik yapılır.
-- Ayar yalnızca eklentinin kurulu olduğu Brave profilini etkiler; Windows sistem proxy'sini ve diğer tarayıcıları değiştirmez.
-- Çoklu dil: arayüz Brave'in arayüz dilini izler (Türkçe, İngilizce, Almanca, İspanyolca). Yeni dil dosyaları `_locales/<dil>/messages.json` eklenerek genişletilebilir; `default_locale` İngilizce'dir, eksik anahtarlar İngilizceye düşer.
+- Multiple proxy profiles: IP/host, port, username and password.
+- The country of the proxy host is shown automatically when you add a profile.
+- Switch the active proxy or turn it off with one click from the popup.
+- Normal and private Brave windows keep separate active profiles.
+- Proxy authentication is handled automatically through `webRequestAuthProvider`.
+- Settings only affect the Brave profile where the extension is installed. The Windows system proxy and other browsers are left untouched.
+- Multiple languages: the interface follows Brave's UI language (Turkish, English, German, Spanish). More languages can be added with `_locales/<lang>/messages.json` files. `default_locale` is English, so missing keys fall back to English.
 
-## Gizli pencere
+## Private windows
 
-Eklenti ayrıntılarında **Gizli modda izin ver** açık olmalı. Gizli pencerede popup'ı açıp normal pencereden ayrı bir aktif profil seçebilirsiniz. Gizli pencere izni kapalıysa proxy uygulanmaz.
+**Allow in Private** must be turned on in the extension details. Open the popup in a private window to pick an active profile separate from your normal windows. If private access is off, no proxy is applied there.
 
-## Geliştirme kontrolü
+## Development checks
 
 ```powershell
 node test/validate.mjs
@@ -33,25 +33,25 @@ node --check background.js
 node --check popup.js
 ```
 
-Geçici bir Brave profiliyle gerçek yükleme ve proxy testi:
+Real install and proxy test with a temporary Brave profile:
 
 ```powershell
-$env:PROXY_HOST="203.0.113.10"; $env:PROXY_PORT="3128"; $env:PROXY_USER="kullanici"; $env:PROXY_PASS="parola"
+$env:PROXY_HOST="203.0.113.10"; $env:PROXY_PORT="3128"; $env:PROXY_USER="username"; $env:PROXY_PASS="password"
 node test/smoke.mjs
 ```
 
-Test; eklentinin yüklendiğini, ülke sorgusunu, proxy ayarının uygulandığını ve sayfa trafiğinin proxy IP'sinden çıktığını doğrular. `PROXY_HOST` verilmezse yalnızca yükleme ve API kontrolü yapılır. Gerçek Brave profilinize dokunmaz.
+The test confirms that the extension loads, the country lookup works, the proxy setting is applied and page traffic leaves through the proxy IP. Without `PROXY_HOST` it only checks loading and the APIs. Your real Brave profile is never touched.
 
-Dil testleri (popup metinleri ve hata mesajları 4 dilde):
+Language tests (popup text and error messages in 4 languages):
 
 ```powershell
 node test/i18n.mjs
 node test/i18n-errors.mjs
 ```
 
-## Notlar
+## Notes
 
-- Ülke sorgusu `ipwho.is` servisine proxy host adresini gönderir. Servis kullanılamazsa profil yine kaydedilir ve ülke alanı boş kalır.
-- Kullanıcı adı ve parolalar Brave'in `chrome.storage.local` alanında düz metin tutulur. Bu alanı cihazınızdaki Brave profili korur; eklentiye güvenmediğiniz bir kod eklemeyin.
-- Bu sürüm HTTP proxy şemasını kullanır; Squid'in HTTP proxy ve HTTPS CONNECT desteğiyle çalışır. SOCKS profilleri bu sürümün kapsamı dışındadır.
-- Popup her tıklamada bağlantıyı ayrıca test etmez; hatalı proxy Brave'in ağ hatası olarak görünür. Gerçek bağlantı `test/smoke.mjs` ile doğrulanabilir.
+- The country lookup sends the proxy host address to the `ipwho.is` service. If the service is unavailable, the profile is still saved with an empty country field.
+- Usernames and passwords are stored as plain text in Brave's `chrome.storage.local`. This storage is protected by the Brave profile on your device, so do not add code you do not trust to the extension.
+- This version uses the HTTP proxy scheme and works with Squid's HTTP proxy and HTTPS CONNECT support. SOCKS profiles are outside the scope of this version.
+- The popup does not test the connection on every click. A broken proxy shows up as a Brave network error. Real connectivity can be verified with `test/smoke.mjs`.
